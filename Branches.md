@@ -6,4 +6,4 @@ When filing Pull Requests for code changes, you should _not_ include translation
 
 # Merge pipeline
 
-When changes are merged into the Master branch, Travis CI runs checks on the build and if it passes, pushes the changes through to the Production branch, which is then pulled to the live tool. This will run migration and string localization processes automatically.
+When changes are merged into the Master branch, Travis CI runs checks on the build and if it passes, pushes the changes through to the Production branch, which is then pulled to the live tool. This will run migration and string localization processes automatically via [this script](https://github.com/WikipediaLibrary/TWLight/blob/production/bin/twlight_update_code.sh).
