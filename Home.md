@@ -14,5 +14,6 @@ Here you'll find all our technical documentation, including how to get the tool 
 * [[Staging]]
 
 # Code documentation
+* [[Code style]]
 * [[Shell scripts]]
 * [[Translation]]
