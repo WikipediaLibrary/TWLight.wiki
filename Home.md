@@ -11,6 +11,7 @@ Here you'll find all our technical documentation, including how to get the tool 
 
 # Production setup
 * [[Debian Server setup]]
+* [[Staging]]
 
 # Code documentation
 * [[Shell scripts]]
