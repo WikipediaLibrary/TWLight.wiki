@@ -3,16 +3,15 @@ Welcome to the Library Card platform (TWLight) Wiki!
 Here you'll find all our technical documentation, including how to get the tool set up locally, our repository practices and configuration, and code documentation.
 
 # Repository
-[[Branches]]
+* [[Branches]]
 
 # Local development
-[[Local setup]]
-[[PyCharm setup]]
+* [[Local setup]]
+* [[PyCharm setup]]
 
 # Production setup
-[[Debian Server setup]]
+* [[Debian Server setup]]
 
 # Code documentation
-[[Shell scripts]]
-
-[[Translation]]
+* [[Shell scripts]]
+* [[Translation]]
