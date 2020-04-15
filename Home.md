@@ -6,6 +6,7 @@ Here you'll find all our technical documentation, including how to get the tool 
 * [[Branches]]
 
 # Local development
+* [[Local setup]]
 * [[PyCharm setup]]
 
 # Production setup
