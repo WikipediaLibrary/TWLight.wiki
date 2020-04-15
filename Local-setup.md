@@ -1,7 +1,11 @@
 # Quick Installation for Developers
 
-- Get Docker and Docker Compose
-- Fire up an empty TWLight instance `docker-compose build && docker-compose up`
-- Run migrations `docker-compose exec twlight /app/bin/virtualenv_migrate.sh`
-- See the thing running on [localhost](http://localhost/)
-- Get an interactive shell `docker-compose exec twlight bash`
+- Get [Docker](https://www.docker.com/) and [Docker Compose](https://docs.docker.com/compose/)
+- Download the repository
+- From the repository folder, run `docker-compose build && docker-compose up`
+- Run migrations with `docker-compose exec twlight /app/bin/virtualenv_migrate.sh`
+- Check the tool is running successfully at [localhost](http://localhost/)
+
+See [[Shell scripts]] for guidance on running tests and other Django tools.
+
+You can get an interactive shell with `docker-compose exec twlight bash`.
