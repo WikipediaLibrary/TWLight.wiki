@@ -17,6 +17,5 @@ Issue tracking and discussion takes place on [Phabricator](https://phabricator.w
 
 # Code documentation
 * [[Code style]]
-* [[Repository structure]]
 * [[Shell scripts]]
 * [[Translation]]
