@@ -14,6 +14,7 @@ Issue tracking and discussion takes place on [Phabricator](https://phabricator.w
 # Production setup
 * [[Debian Server setup]]
 * [[Staging]]
+* [[EZProxy server]]
 
 # Code documentation
 * [[Code style]]
