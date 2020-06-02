@@ -9,7 +9,11 @@ Local development
 
 Production setup
 * [[Debian Server setup]]
+* [[Errors and downtime]]
+* [[EZProxy server]]
+* [[Staging]]
 
 Code documentation
+* [[Code style]]
 * [[Shell scripts]]
 * [[Translation]]
