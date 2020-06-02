@@ -4,6 +4,8 @@ Here you'll find all our technical documentation, including how to get the tool 
 
 Issue tracking and discussion takes place on [Phabricator](https://phabricator.wikimedia.org/project/view/2765/).
 
+Check out our [[Getting Started]] guide to get up to speed with the project.
+
 # Repository
 * [[Branches and pull requests|Branches]]
 
