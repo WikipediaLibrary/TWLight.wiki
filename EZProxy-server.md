@@ -11,7 +11,7 @@ The repository for that server's configuration can be found at [WikipediaLibrary
   * Partner group names should be `Group Px` where `x` is the ID of the partner in the library card platform.
   * Stream group names should be `Group PxSy` where `x` is the ID of the partner, and `y` is the ID of the stream in the library card platform.
 
-`ezproxy.usr` provides the [ticket authentication configuration](https://help.oclc.org/Library_Management/EZproxy/Authenticate_users/EZproxy_authentication_methods/Ticket_authentication) for EZproxy and must also be updated when the set of bundle or proxy resources changes. You won't find it in source control, because it contains secrets. You'll just need to pull the current configuration from the hosted server and edit a local copy. The file follows the following convention:
+`ezproxy.usr` provides the [ticket authentication configuration](https://help.oclc.org/Library_Management/EZproxy/Authenticate_users/EZproxy_authentication_methods/Ticket_authentication) for EZproxy and must also be updated when the set of bundle or proxy resources changes. You won't find it in source control, because it contains secrets. You'll need to pull the current configuration from the hosted server and edit a local copy. The file follows the following convention:
 
 ```
 ::Ticket
@@ -22,7 +22,7 @@ IfUnauthenticated; Stop
 ```
 
 Where the groups listed in `AcceptGroups` must be kept in sync with the resource groups in `ezproxy.cfg`.
-The groups can be extract from `ezproxy.cfg` with a shell command, such as:
+The groups can be extracted from `ezproxy.cfg` with a shell command, such as:
 ```
 grep "^Group" ezproxy.cfg | cut -d ' ' -f 2 | tr '\n' '+' | sed 's/\+Default+//g'
 ```
