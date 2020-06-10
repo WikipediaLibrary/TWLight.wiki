@@ -2,6 +2,8 @@ We have a hosted [OCLC EZProxy](https://www.oclc.org/en/ezproxy.html) server for
 
 The repository for that server's configuration can be found at [WikipediaLibrary/twlight_ezproxy](https://github.com/WikipediaLibrary/twlight_ezproxy).
 
+# Configuring resources
+
 * To configure a resource for proxy or bundle access, a [database stanza](https://help.oclc.org/Library_Management/EZproxy/EZproxy_configuration/Introduction_to_database_stanza_directives) must be added to `ezproxy.cfg`.
 * We prefer to use [OCLC-provided stanzas](https://help.oclc.org/Library_Management/EZproxy/Database_stanzas) where possible.
   * Many of the stanzas offer an optional hosted EZproxy Include File. We prefer these because hosted EZproxy customers receive automatic updates with OCLC’s latest version of this stanza.
@@ -28,3 +30,7 @@ grep "^Group" ezproxy.cfg | cut -d ' ' -f 2 | tr '\n' '+' | sed 's/\+Default+//g
 ```
 
 Details for deploying configuration changes to the hosted service can be found in the Hosted EZproxy Self Service Guide.
+
+# Logs
+
+Usage logs are available to TWL staff at https://wikipedialibrary.idm.oclc.org/public/admin.htm. The login details for this interface are located in 1Password.
