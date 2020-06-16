@@ -3,7 +3,7 @@
 Make sure that `/data/project/<environment>` exists. On WMF servers, this is provided by setting `mount_nfs: true` in the instance Hiera configuration.
 
 If you are feeling trustworthy, go ahead and pipe our script directly into a root shell on your server.
-What's the worst that could happen?
+What's the worst that could happen? Note that there is currently an issue with the cron tasks created by the script, so those will need to be manually edited to match what is on this page.
 
 `sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/WikipediaLibrary/TWLight/production/bin/debian_swarm_deploy.sh)"`
 
