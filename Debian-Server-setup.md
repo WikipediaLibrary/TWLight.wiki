@@ -36,6 +36,6 @@ printf "This is a secret" | docker secret create TWLIGHT_EZPROXY_SECRET -
 > crontab -e
 # Run django_cron tasks.
 */5 * * * *  docker exec -t $(docker ps -q -f name=staging_twlight) /app/bin/twlight_docker_entrypoint.sh python manage.py runcrons
-# Update the running TWLight service if there is a new image. The initial pull is just to verify that the image is valid. Otherwise an inaccessible image could break the service.
-*/5 * * * *  docker pull wikipedialibrary/twlight:branch_staging >/dev/null && docker service update --image wikipedialibrary/twlight:branch_staging staging_twlight
+# Update the running TWLight service if there is a new image.
+*/5 * * * *  /srv/TWLight/bin/./twlight_docker_deploy.sh staging staging_twlight
 ```
