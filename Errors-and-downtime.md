@@ -4,4 +4,4 @@ We use [Uptime Robot](https://uptimerobot.com/) to monitor the production and st
 
 The mailing list also receives notifications for any Django `ERROR`-level logs, and emails from [OCLC System Alerts](https://oclc.service-now.com/status).
 
-Contact Sam Walton or Jason Sherman if you want to be added to the mailing list. List membership is currently restricted to Wikipedia Library staff for data and privacy protection.
+List membership is currently restricted to Wikipedia Library staff for data and privacy protection.
