@@ -13,7 +13,7 @@ Check out our [[Getting Started]] guide to get up to speed with the project.
 * [[Local setup]]
 * [[PyCharm setup]]
 
-# Production setup
+# Servers
 * [[Debian Server setup]]
 * [[Errors and downtime]]
 * [[EZProxy server]]
