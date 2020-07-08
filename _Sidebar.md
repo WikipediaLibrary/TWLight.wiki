@@ -7,7 +7,7 @@ Local development
 * [[Local setup]]
 * [[PyCharm setup]]
 
-Production setup
+Servers
 * [[Debian Server setup]]
 * [[Errors and downtime]]
 * [[EZProxy server]]
