@@ -7,7 +7,7 @@ What's the worst that could happen? Note that there is currently an issue with t
 
 `sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/WikipediaLibrary/TWLight/production/bin/debian_swarm_deploy.sh)"`
 
-You should at least check the source at [bin/debian_swarm_deploy.sh](bin/debian_swarm_deploy.sh)
+You should at least check the source at [bin/debian_swarm_deploy.sh](https://github.com/WikipediaLibrary/TWLight/blob/master/bin/debian_swarm_deploy.sh)
 
 Alternatively, you could follow these instructions; the staging environment is used in the following examples.
 
