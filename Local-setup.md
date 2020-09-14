@@ -1,6 +1,6 @@
 # Quick Installation for Developers
 
-- Get [Docker](https://www.docker.com/) and [Docker Compose](https://docs.docker.com/compose/)
+- Get [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/)
 - Download the repository
 - From the repository folder, run `docker-compose build && docker-compose up`
 - Run migrations with `docker-compose exec twlight /app/bin/virtualenv_migrate.sh`
