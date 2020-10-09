@@ -34,6 +34,8 @@ printf "This is a secret" | docker secret create TWLIGHT_EZPROXY_SECRET -
 - Enable cron tasks for Django tasks and for applying updated Docker images:
 ```
 > crontab -e
+# Prune old images and volumes daily.
+0 5 * * * docker system prune -a -f; docker volume rm $(docker volume ls -qf dangling=true)
 # Run django_cron tasks.
 */5 * * * *  docker exec -t $(docker ps -q -f name=staging_twlight) /app/bin/twlight_docker_entrypoint.sh python manage.py runcrons
 # Update the running TWLight service if there is a new image.
