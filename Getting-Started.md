@@ -21,7 +21,7 @@ The Library Card platform is deployed using [Docker](https://www.docker.com/), w
 * `twlight` - the [Django](https://www.djangoproject.com/) application
 * `web` - the [nginx](https://www.nginx.com/) web server
 
-We are currently running Django 1.11, however a [Django 2 upgrade](https://phabricator.wikimedia.org/T238754) is planned. When you're reading Django documentation, please ensure you're reading the 1.11 version.
+We are currently running Django 3.0. When you're reading Django documentation, please ensure you're reading the 3.0 version.
 
 Users don't create accounts within the tool, instead they are authenticated via [OAuth](https://www.mediawiki.org/wiki/OAuth/For_Developers), logging in with their Wikimedia username.
 
