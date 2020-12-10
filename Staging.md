@@ -6,7 +6,7 @@ Staging uses a copy of the production database and in most respects behaves like
 
 To test your changes on the Staging site, to test against live data or in a close-to-production environment, simply (force) push your commits to the `staging` branch (e.g. `git push origin <local_branch_name>:staging --force`).
 
-Travis CI will build the staging branch (see branch builds [here](https://travis-ci.org/github/WikipediaLibrary/TWLight/branches)) and publish it to [wikipedialibrary/twlight:branch_staging on Docker Hub](https://hub.docker.com/r/wikipedialibrary/twlight/tags?page=1&name=branch_staging). The staging server polls for new images with this tag every few minutes.
+Travis CI will build the staging branch (see branch builds [here](https://travis-ci.org/github/WikipediaLibrary/TWLight/branches)) and publish it to the `branch_staging` tag on [https://quay.io/repository/wikipedialibrary/twlight](https://quay.io/repository/wikipedialibrary/twlight?tab=tags). The staging server polls for new images with this tag every few minutes.
 
 If you would like to test your changes in this environment and don't have push permissions for the repository, please let a member of the TWL team know and we can pull your code down.
 
