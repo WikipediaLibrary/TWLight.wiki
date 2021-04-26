@@ -2,7 +2,7 @@ When creating or editing a resource, the short and long descriptions cannot be e
 
 Changes to these files will take a short amount of time to be picked up by the Library Card platform (usually no more than X minutes). The only files which should be edited on Github are the `en` and `qqq` files - all others should be edited via [https://translatewiki.net/wiki/Translating:Wikipedia_Library_Card_Platform](TranslateWiki).
 
-== Creating a resource ==
+# Creating a resource
 To create a new resource:
 * Create an entry via the Library Card administrator interface
 * Open the English descriptions file ([partner_descriptions.json](https://github.com/WikipediaLibrary/TWLight/blob/master/locale/en/partner_descriptions.json)) and click the 'Edit this file' pencil
@@ -10,7 +10,7 @@ To create a new resource:
 * Open the qqq file ([partner_descriptions.json](https://github.com/WikipediaLibrary/TWLight/blob/master/locale/qqq/partner_descriptions.json)) and click the 'Edit this file' pencil
 ** Add a new line with the following format: `"<NUMBER>_short_description": ",<TRANSLATOR COMMENT>",` replacing `<NUMBER>` with the new resource's number and `<TRANSLATOR COMMENT>` with a helpful descriptive comment for translators. Likewise, optionally add a line `"<NUMBER>_description": ",<TRANSLATOR COMMENT>",` if a long description was added. The formatting for this can usually copy the other translator comments.
 
-== Editing a resource ==
+# Editing a resource
 To edit an existing resource:
 * Find the resource's number in the Library Card
 * Navigate to the English partner description ([partner_descriptions.json](https://github.com/WikipediaLibrary/TWLight/blob/master/locale/en/partner_descriptions.json) and click the 'Edit this file' pencil
