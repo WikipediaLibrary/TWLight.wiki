@@ -13,5 +13,5 @@ To create a new resource:
 # Editing a resource
 To edit an existing resource:
 * Find the resource's number in the Library Card
-* Navigate to the English partner description ([partner_descriptions.json](https://github.com/WikipediaLibrary/TWLight/blob/master/locale/en/partner_descriptions.json) and click the 'Edit this file' pencil
+* Navigate to the English partner description ([partner_descriptions.json](https://github.com/WikipediaLibrary/TWLight/blob/master/locale/en/partner_descriptions.json)) and click the 'Edit this file' pencil
 * Edit the line corresponding to the number for this resource
