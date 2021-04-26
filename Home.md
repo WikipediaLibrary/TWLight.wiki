@@ -23,3 +23,6 @@ Check out our [[Getting Started]] guide to get up to speed with the project.
 * [[Code style]]
 * [[Shell scripts]]
 * [[Translation]]
+
+# Other
+* [[Editing resource descriptions]]
