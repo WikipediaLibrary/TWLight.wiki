@@ -6,9 +6,9 @@ Changes to these files will take a short amount of time to be picked up by the L
 To create a new resource:
 * Create an entry via the Library Card administrator interface
 * Open the English descriptions file ([partner_descriptions.json](https://github.com/WikipediaLibrary/TWLight/blob/master/locale/en/partner_descriptions.json)) and click the 'Edit this file' pencil
-** Add a new line with the following format: `"<NUMBER>_short_description": ",<DESCRIPTION>",` replacing `<NUMBER>` with the new resource's number and `<DESCRIPTION>` with the short description. Likewise, optionally add a line `"<NUMBER>_description": ",<DESCRIPTION>",` if a long description is required.
+  * Add a new line with the following format: `"<NUMBER>_short_description": ",<DESCRIPTION>",` replacing `<NUMBER>` with the new resource's number and `<DESCRIPTION>` with the short description. Likewise, optionally add a line `"<NUMBER>_description": ",<DESCRIPTION>",` if a long description is required.
 * Open the qqq file ([partner_descriptions.json](https://github.com/WikipediaLibrary/TWLight/blob/master/locale/qqq/partner_descriptions.json)) and click the 'Edit this file' pencil
-** Add a new line with the following format: `"<NUMBER>_short_description": ",<TRANSLATOR COMMENT>",` replacing `<NUMBER>` with the new resource's number and `<TRANSLATOR COMMENT>` with a helpful descriptive comment for translators. Likewise, optionally add a line `"<NUMBER>_description": ",<TRANSLATOR COMMENT>",` if a long description was added. The formatting for this can usually copy the other translator comments.
+  * Add a new line with the following format: `"<NUMBER>_short_description": ",<TRANSLATOR COMMENT>",` replacing `<NUMBER>` with the new resource's number and `<TRANSLATOR COMMENT>` with a helpful descriptive comment for translators. Likewise, optionally add a line `"<NUMBER>_description": ",<TRANSLATOR COMMENT>",` if a long description was added. The formatting for this can usually copy the other translator comments.
 
 # Editing a resource
 To edit an existing resource:
