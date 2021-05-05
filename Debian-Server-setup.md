@@ -26,6 +26,8 @@ printf "This is a secret" | docker secret create SECRET_KEY -
 printf "This is a secret" | docker secret create TWLIGHT_OAUTH_CONSUMER_KEY -
 printf "This is a secret" | docker secret create TWLIGHT_OAUTH_CONSUMER_SECRET -
 printf "This is a secret" | docker secret create TWLIGHT_EZPROXY_SECRET -
+printf "This is a secret" | docker secret create MATOMO_SITEID -
+printf "This is a secret" | docker secret create MATOMO_AUTH_TOKEN -
 ```
 - deploy for your environment `docker stack deploy -c docker-compose.yml -c docker-compose.staging.yml staging`
   - Repeat this step if you add secrets after deployment or update your docker-compose files.
