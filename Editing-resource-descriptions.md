@@ -1,6 +1,6 @@
 When creating or editing a resource, the short and long descriptions cannot be edited in the administrator interface. Instead, changes need to be submitted via Github.
 
-Changes to these files will take a short amount of time to be picked up by the Library Card platform (usually no more than X minutes). The only files which should be edited on Github are the `en` and `qqq` files - all others should be edited via [https://translatewiki.net/wiki/Translating:Wikipedia_Library_Card_Platform](TranslateWiki).
+Changes to these files will take a short amount of time to be picked up by the Library Card platform (usually no more than 30 minutes). The only files which should be edited on Github are the `en` and `qqq` files - all others should be edited via [https://translatewiki.net/wiki/Translating:Wikipedia_Library_Card_Platform](TranslateWiki).
 
 # Creating a resource
 To create a new resource:
