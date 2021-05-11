@@ -26,3 +26,4 @@ Check out our [[Getting Started]] guide to get up to speed with the project.
 
 # Other
 * [[Editing resource descriptions]]
+* [[Editing tags]]
