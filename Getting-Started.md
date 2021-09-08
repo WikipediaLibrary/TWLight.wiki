@@ -1,5 +1,7 @@
 Whether you're a Wikimedia Foundation staff member or a volunteer contributor, thank you for your interest in contributing to this project! We hope this guide will provide a helpful overview of the project, both at a high level and technically, with links pointing you to further reading.
 
+If you want to find tasks to work on, check out the Open Tasks column of the [Library-Card-Platform board on Phabricator](https://phabricator.wikimedia.org/tag/library-card-platform/).
+
 # The Wikipedia Library
 
 The Wikipedia Library is a program at the [Wikimedia Foundation](https://wikimediafoundation.org/) which aims to support Wikimedia's editor community through access to reliable sources of information. Projects like Wikipedia rely heavily on reliable sources and citations through core policies like [Verifiability](https://en.wikipedia.org/wiki/Wikipedia:Verifiability). One of the most pressing issues facing editors when they research topics to write about them on Wikipedia is paywalls. Huge volumes of reliable sources, from scientific research to books, are not free to read - editors need to either pay a subscription to access them or are required to find a local library or institution through which they can gain access. The Wikipedia Library creates partnerships with content holders to provide free access to the Wikimedia community, a program which is facilitated through the Library Card platform.
