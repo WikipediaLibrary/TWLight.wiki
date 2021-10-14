@@ -43,3 +43,15 @@ printf "This is a secret" | docker secret create MATOMO_AUTH_TOKEN -
 # Update the running TWLight service if there is a new image.
 */5 * * * *  /srv/TWLight/bin/./twlight_docker_deploy.sh staging branch_staging
 ```
+- Setup weekly log rotation truncate docker logs `$ sudo vim /etc/logrotate.d/twl_docker_container_logs`
+```
+/var/lib/docker/containers/*/*-json.log {
+    rotate 0
+    weekly
+    missingok
+    copytruncate
+    postrotate
+        rm "${1}.1"
+    endscript
+}
+```
