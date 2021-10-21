@@ -3,7 +3,7 @@
 - Get [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/)
 - Download the repository
 - From the repository folder, run `docker-compose up --build`
-- Alternatively, to enable the [Django Debug Toolbar](https://django-debug-toolbar.readthedocs.io/en/latest/index.html), run
+- Alternatively, to run with the [Django Debug Toolbar](https://django-debug-toolbar.readthedocs.io/en/latest/index.html) enabled
   - `docker-compose -f docker-compose.yml -f docker-compose.override.yml -f docker-compose.debug_toolbar.yml up --build`
 - Run migrations with `docker-compose exec twlight /app/bin/virtualenv_migrate.sh`
 - Check the tool is running successfully at [localhost](http://localhost/)
