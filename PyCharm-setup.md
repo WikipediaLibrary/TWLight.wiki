@@ -14,7 +14,7 @@ This project can be set up via PyCharm using its support for Docker. Wikimedia d
 5. It may take some time for the interpreter to finish adding. If successful, you should see a long list of python packages including Django.
 6. Open the Services tab in PyCharm's bottom bar. With the Docker entry selected, click the icon with three green arrows, then `Create docker-compose deployment...`
 - Compose file(s) should again be set to both `docker-compose.yml` and `docker-compose.override.yml`
-- Click the Modify button next to `docker-compose up`, Build, then select `Always (--build)`
+- Click the Modify button next to `docker-compose up`, Build, then select Build > Always
 - Click Apply, then Run
 7. You should see the three containers - `twlight_docker_db_1`, `twlight_docker_twlight_1`, and `twlight_docker_web_1` start up correctly, and you should see the platform at `localhost`.
 8. Whenever you want to start the Docker containers again, you can simply click the green arrows, then 'Docker'.
