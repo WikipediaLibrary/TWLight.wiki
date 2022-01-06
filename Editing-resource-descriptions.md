@@ -8,6 +8,7 @@ To create a new resource:
 * Open the English descriptions file ([partner_descriptions.json](https://github.com/WikipediaLibrary/TWLight/blob/master/locale/en/partner_descriptions.json)) and click the 'Edit this file' pencil
   * Add a new line with the following format: `"<NUMBER>_short_description": "<DESCRIPTION>",` replacing `<NUMBER>` with the new resource's database ID (the one that appears in the URL when you click on the resource) and `<DESCRIPTION>` with the short description. Likewise, optionally add a line `"<NUMBER>_description": "<DESCRIPTION>",` if a long description is required.
     * The partner name should be inside `<strong>` tags, like `<strong>Wiley</strong>`
+    * The line before the last one should end in a `,` but the last line doesn't need one
   * Select Propose Changes or the "Create a new branch for this commit and start a pull request" option.
   * Choose a logical name for the pull request branch such as "partner-<NUMBER>-description." (note the dashes instead of spaces) and save the file; this will start a pull request.
   * Please choose a logical name for the pull request. It can be the same as as the branch name, except that spaces are allowed, so "partner `<NUMBER>` description" is a great choice. Create the pull request.
