@@ -10,7 +10,7 @@ To create a new resource:
     * The partner name should be inside `<strong>` tags, like `<strong>Wiley</strong>`
     * The line before the last one should end in a `,` but the last line doesn't need one
   * Select Propose Changes or the "Create a new branch for this commit and start a pull request" option.
-  * Choose a logical name for the pull request branch such as "partner-<NUMBER>-description." (note the dashes instead of spaces) and save the file; this will start a pull request.
+  * Choose a logical name for the pull request branch such as "partner-<NUMBER>-description." (note the dashes instead of spaces) and click 'Create pull request'
   * Please choose a logical name for the pull request. It can be the same as as the branch name, except that spaces are allowed, so "partner `<NUMBER>` description" is a great choice. Create the pull request.
   * Just under the pull request title, you should see text like "`<USERNAME>` wants to merge <N> commits into WikipediaLibrary:master from `<USERNAME>:<BRANCH_NAME>`". `<USERNAME>:<BRANCH_NAME>` is a link; click it to browse the code of your branch.
 * Navigate to the ([locale/qqq/partner_descriptions.json](https://github.com/WikipediaLibrary/TWLight/blob/master/locale/qqq/partner_descriptions.json)) file in your branch and click the 'Edit this file' pencil
