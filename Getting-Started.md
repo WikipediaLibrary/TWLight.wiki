@@ -25,7 +25,7 @@ The Library Card platform is deployed using [Docker](https://www.docker.com/), w
 
 We are currently running Django 3.2. When you're reading Django documentation, please ensure you're reading the 3.2 version.
 
-Users don't create accounts within the tool, instead they are authenticated via [OAuth](https://www.mediawiki.org/wiki/OAuth/For_Developers), logging in with their Wikimedia username.
+Users don't create accounts within the tool, instead they are authenticated via [OAuth](https://www.mediawiki.org/wiki/OAuth/For_Developers), logging in with their Wikimedia username. You may encounter an eligibility error screen when logging in; making your account a superuser, or setting the `ignore_wp_bundle_eligible` user field to True for your account, will enable you to bypass this.
 
 See [[Shell scripts]] for guidance on the scripts available for use in running tests and generating example data.
 
