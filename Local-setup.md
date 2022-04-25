@@ -8,7 +8,9 @@
 - Run migrations with `docker-compose exec twlight /app/bin/virtualenv_migrate.sh`
 - Check the tool is running successfully at [localhost](http://localhost/)
 
-See [[Shell scripts]] for guidance on running tests and other Django tools. After setting up we recommend logging in and then running the example data generation script, which will create a range of sample data to test with: `docker-compose exec twlight /app/bin/virtualenv_example_data.sh` See [[Shell scripts#example data]] for more information.
+See [[Shell scripts]] for guidance on running tests and other Django tools.
+
+After setting up we recommend logging in and then running the example data generation script, which will create a range of sample data to test with: `docker-compose exec twlight /app/bin/virtualenv_example_data.sh`. It will also make the account you logged in with a superuser, which bypasses the eligibility requirement to access the library. See [[Shell scripts#example data]] for more information.
 
 You can get an interactive shell with `docker-compose exec twlight bash`.
 
