@@ -12,12 +12,14 @@ This project can be set up via PyCharm using its support for Docker. Wikimedia d
 - Service should be set to `twlight`.
 - Set Python interpreter path to `/venv/bin/python3` (you will need to select the 'invalid' option in the dropdown)
 5. It may take some time for the interpreter to finish adding. If successful, you should see a long list of python packages including Django.
-6. Open the Services tab in PyCharm's bottom bar. With the Docker entry selected, click the icon with three green arrows, then `Create docker-compose deployment...`
+6. Select Run > Edit Configurations
+- Click the + to create a new Docker configuration
 - Compose file(s) should again be set to both `docker-compose.yml` and `docker-compose.override.yml`
 - Click the Modify button next to `docker-compose up`, Build, then select Build > Always
-- Click Apply, then Run
-7. You should see the three containers - `twlight_docker_db_1`, `twlight_docker_twlight_1`, and `twlight_docker_web_1` start up correctly, and you should see the platform at `localhost`.
-8. Whenever you want to start the Docker containers again, you can simply click the green arrows, then 'Docker'.
+- Click Apply, then Ok
+7. Click Run > Run 'docker-compose.yml: Compose deployment'
+8. You should see the three containers - `twlight_docker_db_1`, `twlight_docker_twlight_1`, and `twlight_docker_web_1` start up correctly, and you should see the platform at `localhost`.
+9. Whenever you want to start the Docker containers again, simply perform step 7.
 
 ## Potential issues
 - `Cannot start service db: driver failed programming external connectivity on endpoint...`: Occassional problem which stops docker containers from starting. To solve, simply restart the docker service.
