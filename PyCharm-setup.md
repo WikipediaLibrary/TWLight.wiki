@@ -7,10 +7,10 @@ This project can be set up via PyCharm using its support for Docker. Wikimedia d
 1. After installing Docker, ensure it's using Linux Containers, and in settings, enable the 'Expose daemon on tcp://localhost:2375 without TLS' option in settings.
 2. In PyCharm, open the repository folder, and navigate to Project Settings (File > Settings)
 3. Under Build, Execution, Deployment > Docker, click the + symbol and check the TCP socket option is selected. The value for Engine API URL should be `tcp://localhost:2375`.
-4. Navigate to Project > Python Interpreter in Settings, click the cog/gear icon in the top right, then Add... and select the Docker Compose tab
+4. In Settings, navigate to Project > Python Interpreter and click Add Interpreter in the top right, then On Docker Compose
 - Configuration file(s) should be set to both `docker-compose.yml` and `docker-compose.override.yml`
 - Service should be set to `twlight`.
-- Set Python interpreter path to `/venv/bin/python3`
+- Set Python interpreter path to `/venv/bin/python3` (you will need to select the 'invalid' option in the dropdown)
 5. It may take some time for the interpreter to finish adding. If successful, you should see a long list of python packages including Django.
 6. Open the Services tab in PyCharm's bottom bar. With the Docker entry selected, click the icon with three green arrows, then `Create docker-compose deployment...`
 - Compose file(s) should again be set to both `docker-compose.yml` and `docker-compose.override.yml`
