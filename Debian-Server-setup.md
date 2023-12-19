@@ -2,6 +2,10 @@
 
 Make sure that `/data/project/<environment>` exists. On WMF servers, this is provided by setting `mount_nfs: true` in the instance Hiera configuration.
 
+## Email
+
+### DKIM
+
 Create email signing private (dkim) / public (dkim.pub.pkcs8) keypair
 ```
 ssh-keygen -t rsa -b 1024 -m PEM -P "" -f dkim
@@ -24,7 +28,13 @@ maps to
 ```
 note that <environment> here needs to match the `DKIM_SELECTOR` environment variable defined in conf/<environment>.twlight.env, which should match the environment name. You'll omit the BEGIN/END markers as well as linebreaks in the DNS record value.
 
+### SPF
+an SPF dns record is domain-wide and not-server specific. It should already be created, but is documented here for posterity:
+```
+twl.wmflabs.org.	60	IN	TXT	"v=spf1 a:mx-out03.wmcloud.org a:mx-out04.wmcloud.org ~all"
+```
 
+## Docker Swarm
 If you are feeling trustworthy, go ahead and pipe our script directly into a root shell on your server.
 What's the worst that could happen?
 
