@@ -2,6 +2,29 @@
 
 Make sure that `/data/project/<environment>` exists. On WMF servers, this is provided by setting `mount_nfs: true` in the instance Hiera configuration.
 
+Create email signing private (dkim) / public (dkim.pub.pkcs8) keypair
+```
+ssh-keygen -t rsa -b 1024 -m PEM -P "" -f dkim
+ssh-keygen -f dkim.pub -m PKCS8 -e > dkim.pub.pkcs8
+```
+
+Use the public key in a DKIM DNS TXT record:
+contents of `dikim.pub.pkcs8`:
+```
+-----BEGIN PUBLIC KEY-----
+****************************************************************
+****************************************************************
+****************************************************************
+************************
+-----END PUBLIC KEY-----
+```
+maps to
+```
+<environment>._domainkey.twl.wmflabs.org. 60 IN TXT	"v=DKIM1;t=s;p=************************************************************************************************************************************************************************************************************************;adkim=s;"
+```
+note that <environment> here needs to match the `DKIM_SELECTOR` environment variable defined in conf/<environment>.twlight.env, which should match the environment name. You'll omit the BEGIN/END markers as well as linebreaks in the DNS record value.
+
+
 If you are feeling trustworthy, go ahead and pipe our script directly into a root shell on your server.
 What's the worst that could happen?
 
@@ -21,6 +44,21 @@ Alternatively, you could follow these instructions; the staging environment is u
 printf "This is a secret" | docker secret create DJANGO_DB_NAME -
 printf "This is a secret" | docker secret create DJANGO_DB_USER -
 printf "This is a secret" | docker secret create DJANGO_DB_PASSWORD -
+printf "'''-----BEGIN RSA PRIVATE KEY-----
+****************************************************************
+****************************************************************
+****************************************************************
+****************************************************************
+****************************************************************
+****************************************************************
+****************************************************************
+****************************************************************
+****************************************************************
+****************************************************************
+****************************************************************
+****************************************************************
+************************************************
+-----END RSA PRIVATE KEY-----'''" | docker secret create DKIM_PRIVATE_KEY -
 printf "This is a secret" | docker secret create MYSQL_ROOT_PASSWORD -
 printf "This is a secret" | docker secret create SECRET_KEY -
 printf "This is a secret" | docker secret create TWLIGHT_OAUTH_CONSUMER_KEY -
@@ -29,6 +67,7 @@ printf "This is a secret" | docker secret create TWLIGHT_EZPROXY_SECRET -
 printf "This is a secret" | docker secret create MATOMO_SITEID -
 printf "This is a secret" | docker secret create MATOMO_AUTH_TOKEN -
 ```
+- delete dkim key files: `rm dkim dkim.pub dkim.pub.pkcs8`
 - deploy for your environment `docker stack deploy -c docker-compose.yml -c docker-compose.staging.yml staging`
   - Repeat this step if you add secrets after deployment or update your docker-compose files.
 - Restore state from a backup `docker exec -t $(docker ps -q -f name=staging_twlight) /app/bin/virtualenv_restore.sh /app/backup/dd.hh.tar.gz`
