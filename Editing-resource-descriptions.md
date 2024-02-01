@@ -14,7 +14,8 @@ To create a new resource:
   * Please choose a logical name for the pull request. It can be the same as as the branch name, except that spaces are allowed, so "partner `<NUMBER>` description" is a great choice. Create the pull request.
   * Just under the pull request title, you should see text like "`<USERNAME>` wants to merge <N> commits into WikipediaLibrary:master from `<USERNAME>:<BRANCH_NAME>`". `<USERNAME>:<BRANCH_NAME>` is a link; click it to browse the code of your branch.
 * Navigate to the ([locale/qqq/partner_descriptions.json](https://github.com/WikipediaLibrary/TWLight/blob/master/locale/qqq/partner_descriptions.json)) file in your branch. You can get here by going to your pull request and clicking the "from" branch name.
-  * Click the 'Edit this file' pencil
+  * Navigate to via the file browser `locale/qqq/partner_descriptions.json`
+  * Click the 'Edit the file' pencil
   * Add a new line with the following format: `"<NUMBER>_short_description": "<TRANSLATOR COMMENT>",` replacing `<NUMBER>` with the new resource's database ID and `<TRANSLATOR COMMENT>` with a helpful descriptive comment for translators. Likewise, optionally add a line `"<NUMBER>_description": "<TRANSLATOR COMMENT>",` if a long description was added. The formatting for this can usually copy the other translator comments.
   * Select the choice to "Commit directly to the `<BRANCH_NAME>` branch." This will put both changes into the same pull request.
 
