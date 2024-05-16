@@ -16,7 +16,7 @@ The chances are good that the git revision history on the staging server will be
 
 * shell in: `ssh <staging.fqdn>`
 * start a tmux session `tmux`
-  * in case your SSH session is interrupted/broken, you shell back in and `tmux attach`
+  * in case your SSH session is interrupted/broken, shell back in and `tmux attach`
 * become the twlight user `sudo su twlight`
 * go the project directory `cd /srv/TWLight`
 * verify the local and remote staging branches have diverged `git status`
