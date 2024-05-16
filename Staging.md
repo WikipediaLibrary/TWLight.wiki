@@ -1,6 +1,6 @@
 We have a staging environment hosted adjacent to the production site at https://twlight-staging.wmflabs.org/.
 
-Staging uses a copy of the production database and in most respects behaves like the Production tool.
+Staging uses a copy of the production database and in most respects behaves like the Production tool. Deploying changes to the staging environment requires SSH access to the staging server. These steps assume you have a working twlight stack.
 
 [//]: # ( Preprod workflow routes users back to production site: We also have a pre-production EZProxy environment, which is linked to Staging and should allow testing of most authentication workflows.)
 
@@ -28,7 +28,7 @@ The chances are good that the git revision history on the staging server will be
 
 You may now try to run migrations `docker exec -it $(docker ps -q -f name=staging_twlight) bin/virtualenv_migrate.sh`
 
-The chances are good that the database will break when overwriting staging from a new branch due to incompatible migration graphs. The simplest fix is to restore a backup of production data in order to test your changes against real state; this requires SSH access to the staging server. These steps assume you have a working twlight stack.
+The chances are good that the database will break when overwriting staging from a new branch due to incompatible migration graphs. The simplest fix is to restore a backup of production data in order to test your changes against real state.
 
 * determine the most recent backup in the production directory: `ls -tr /data/project/prod/ | tail -n 1`
 * copy that file into the staging folder: `sudo cp /data/project/prod/<filename> /data/project/staging/`
