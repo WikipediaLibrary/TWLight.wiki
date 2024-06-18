@@ -23,7 +23,10 @@ The deployment script will create all of the key material and print out the info
 ```
 <environment>._domainkey.twl.wmflabs.org. 60 IN TXT	"v=DKIM1;t=s;p=************************************************************************************************************************************************************************************************************************;adkim=s;"
 ```
-note that <environment> here needs to match the `DKIM_SELECTOR` environment variable defined in conf/<environment>.twlight.env, which should match the environment name. You'll omit the BEGIN/END markers as well as linebreaks in the DNS record value.
+note that:
+- `<environment>` must match the `DKIM_SELECTOR` environment variable defined in `conf/<environment>.twlight.env`
+- `DKIM_SELECTOR` should match the deployment environment
+- In the case of a staging server, all of these should be `staging`
  
 ## Housekeeping
 - Restore state from a backup `docker exec -t $(docker ps -q -f name=staging_twlight) /app/bin/virtualenv_restore.sh /app/backup/dd.hh.tar.gz`
