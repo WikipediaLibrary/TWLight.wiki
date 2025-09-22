@@ -41,8 +41,14 @@ _("A very long string which "
 )
 ```
 
-# Translatewiki
+# TranslateWiki
 
 Translations for the platform are handled via [translatewiki.net](https://translatewiki.net/wiki/Translating:Wikipedia_Library_Card_Platform), where volunteer contributors add translations. These are synced twice a week - on Mondays and Thursdays.
 
-See [Editing resource descriptions](https://github.com/WikipediaLibrary/TWLight/wiki/Editing-resource-descriptions) and [https://github.com/WikipediaLibrary/TWLight/wiki/Editing-tags](Editing tags) for guidance on adding and editing that data.
+See [Editing resource descriptions](https://github.com/WikipediaLibrary/TWLight/wiki/Editing-resource-descriptions) and [Editing tags](https://github.com/WikipediaLibrary/TWLight/wiki/Editing-tags) for guidance on adding and editing that data.
+
+# Language data
+
+The `locale/language-data.json` file contains all the language codes, autonyms, and script metadata used throughout The Wikipedia Library project. An automated [GitHub Action workflow](https://github.com/WikipediaLibrary/TWLight/actions/workflows/language-data.yml) is configured to create a pull request each month, which contains the latest version of the file from the [upstream repository](https://github.com/wikimedia/language-data).
+
+Django only supports a few languages by default, so TWLight [overrides](https://github.com/WikipediaLibrary/TWLight/blob/master/TWLight/settings/base.py) the default translation settings with additional metadata included in the JSON file.
