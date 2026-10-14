@@ -28,3 +28,5 @@ When working on TWLight locally you may want example data reflecting the live to
 This script can only be generated with an empty database, after you have logged in to an account you want to be made a superuser (the script looks for a single account in the database and makes it a Django superuser).
 
 Wikimedia Foundation staff and contractors can acquire a copy of the live database for local development. For data privacy reasons this should only be used if absolutely necessary, and if deploying changes to the Staging tool wouldn't suffice.
+
+Note that the example data script has not been updated to generate proxy or bundle type partners ([T246331](https://phabricator.wikimedia.org/T246331))
