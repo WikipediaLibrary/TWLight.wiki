@@ -2,7 +2,7 @@
 
 A suite of shell scripts for performing various functions can be found in the /bin folder.
 
-These scripts can be run with, for example `docker-compose exec twlight /bin/migrate.sh`.
+These scripts can be run with, for example `docker-compose exec twlight bin/migrate.sh`.
 
 ## Migrating
 
