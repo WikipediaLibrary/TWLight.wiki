@@ -1,6 +1,6 @@
 Whether you're a Wikimedia Foundation staff member or a volunteer contributor, thank you for your interest in contributing to this project! We hope this guide will provide a helpful overview of the project, both at a high level and technically, with links pointing you to further reading.
 
-If you want to find tasks to work on, check out the Open Tasks column of the [Library-Card-Platform board on Phabricator](https://phabricator.wikimedia.org/tag/library-card-platform/).
+If you want to find tasks to work on, check out the [The-Wikipedia-Library board on Phabricator](https://phabricator.wikimedia.org/tag/the-wikipedia-library/).
 
 # The Wikipedia Library
 
